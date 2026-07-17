@@ -1,0 +1,171 @@
+/* ===========================
+   Student Management Dashboard
+   =========================== */
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#eef2f7;
+}
+
+.navbar{
+    background:linear-gradient(90deg,#0d6efd,#0056d6);
+}
+
+.navbar-brand{
+    font-size:22px;
+    font-weight:700;
+}
+
+.card{
+    border:none;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+    box-shadow:0 12px 30px rgba(0,0,0,.12);
+}
+
+.table{
+    background:#fff;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.table thead th{
+    vertical-align:middle;
+    text-align:center;
+}
+
+.table td{
+    vertical-align:middle;
+    text-align:center;
+}
+
+.badge{
+    font-size:14px;
+    padding:8px 12px;
+}
+
+.btn{
+    border-radius:8px;
+    font-weight:500;
+}
+
+.btn-primary{
+    background:#0d6efd;
+    border:none;
+}
+
+.btn-primary:hover{
+    background:#0b5ed7;
+}
+
+.btn-warning{
+    color:#fff;
+}
+
+.input-group .form-control{
+    border-radius:8px 0 0 8px;
+}
+
+.input-group .btn{
+    border-radius:0;
+}
+
+.input-group .btn:last-child{
+    border-radius:0 8px 8px 0;
+}
+
+footer{
+    background:#212529;
+    color:#fff;
+}
+
+footer p{
+    margin-bottom:6px;
+}
+
+.list-group-item{
+    border:none;
+    padding:10px 0;
+}
+
+.alert{
+    border-radius:10px;
+}
+
+h2,h3,h4,h5,h6{
+    font-weight:600;
+}
+
+.table tbody tr{
+    transition:.2s;
+}
+
+.table tbody tr:hover{
+    background:#f5f9ff;
+}
+
+.shadow-sm{
+    box-shadow:0 6px 18px rgba(0,0,0,.08)!important;
+}
+
+.student-form{
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 8px 25px rgba(0,0,0,.1);
+}
+
+.student-form label{
+    font-weight:600;
+    margin-bottom:6px;
+}
+
+.student-form .form-control{
+    border-radius:8px;
+}
+
+.student-form .btn{
+    min-width:120px;
+}
+
+.dashboard-title{
+    font-weight:700;
+}
+
+.search-bar{
+    width:100%;
+}
+
+@media(max-width:992px){
+
+.text-end{
+    text-align:left!important;
+    margin-top:15px;
+}
+
+.navbar-brand{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.card{
+    margin-bottom:20px;
+}
+
+.student-form{
+    width:100%;
+    padding:20px;
+}
+
+.table{
+    font-size:14px;
+}
+
+}
